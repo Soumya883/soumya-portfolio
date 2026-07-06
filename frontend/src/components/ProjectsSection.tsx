@@ -74,7 +74,7 @@ const containerVariants = {
   show: { opacity: 1, transition: { staggerChildren: 0.18 } },
 };
 
-const itemVariants = {
+const itemVariants: any = {
   hidden: { opacity: 0, y: 50, scale: 0.92 },
   show: {
     opacity: 1,

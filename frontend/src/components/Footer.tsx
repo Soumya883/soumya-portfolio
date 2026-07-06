@@ -10,7 +10,7 @@ export default function Footer() {
         
         <div className="flex items-center gap-6">
           <a
-            href="https://github.com/SoumyaRanjanBehura"
+            href="https://github.com/Soumya883/"
             target="_blank"
             rel="noopener noreferrer"
             className="text-gray-400 hover:text-white transition-colors"
@@ -22,7 +22,7 @@ export default function Footer() {
             <span className="sr-only">GitHub</span>
           </a>
           <a
-            href="https://linkedin.com/in/soumyaranjanbehura"
+            href="https://www.linkedin.com/in/soumya-ranjan-behura-1bba68265/"
             target="_blank"
             rel="noopener noreferrer"
             className="text-gray-400 hover:text-blue-400 transition-colors"
@@ -35,7 +35,7 @@ export default function Footer() {
             <span className="sr-only">LinkedIn</span>
           </a>
           <a
-            href="https://instagram.com"
+            href="https://www.instagram.com/_itz_soumya_._/"
             target="_blank"
             rel="noopener noreferrer"
             className="text-gray-400 hover:text-pink-500 transition-colors"
