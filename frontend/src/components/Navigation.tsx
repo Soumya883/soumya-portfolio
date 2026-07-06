@@ -71,9 +71,9 @@ export default function Navigation() {
           <div>
             <Link href="/contact">
               <motion.button
-                whileHover={{ scale: 1.05, boxShadow: "0 0 25px rgba(168,85,247,0.7)" }}
+                whileHover={{ scale: 1.05, boxShadow: "0 0 30px rgba(168,85,247,0.8)" }}
                 whileTap={{ scale: 0.95 }}
-                className="px-6 py-2.5 bg-gradient-to-r from-purple-600 to-cyan-600 rounded-full text-sm font-bold text-white shadow-lg tracking-wider"
+                className="px-8 py-3 bg-gradient-to-r from-purple-600 to-cyan-600 rounded-full text-base font-extrabold text-white shadow-lg tracking-wider"
               >
                 Hire Me
               </motion.button>
